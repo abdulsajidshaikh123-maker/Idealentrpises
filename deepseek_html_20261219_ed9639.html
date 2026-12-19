@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tyre Factory | Abdul Samad – Premium Tyres</title>
+  <meta name="description" content="Tyre Factory by Abdul Samad. Premium tyres for cars, trucks, motorcycles and industrial vehicles. Call 9768294537 or email Abdul.SamadGmail.Com">
+  <meta name="keywords" content="tyre factory, Abdul Samad, 9768294537, premium tyres, car tyres, truck tyres">
+  <meta name="author" content="Abdul Samad">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background: #f4f7fb;
+      color: #1e2b37;
+      line-height: 1.6;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #0b1a2b, #1b2e44);
+      color: white;
+      padding: 20px 0;
+      border-bottom: 5px solid #f5b042;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo i { color: #f5b042; font-size: 2rem; }
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover { color: #f5b042; }
+
+    /* HERO with background image */
+    .hero {
+      background: linear-gradient(rgba(11,26,43,0.85), rgba(11,26,43,0.9)),
+                  url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+      border-bottom: 5px solid #f5b042;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .hero h1 span { color: #f5b042; }
+    .hero p {
+      font-size: 1.3rem;
+      opacity: 0.9;
+      margin-bottom: 30px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      display: inline-block;
+      background: #f5b042;
+      color: #0b1a2b;
+      font-weight: 700;
+      padding: 16px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: 0.25s;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+    .btn:hover {
+      background: #ffc55a;
+      transform: translateY(-3px);
+    }
+    .btn i { margin-right: 8px; }
+
+    /* STATS */
+    .stats {
+      background: white;
+      padding: 60px 0;
+      text-align: center;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 32px;
+    }
+    .stat h2 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: #f5b042;
+    }
+    .stat p {
+      font-size: 1rem;
+      color: #3a4c5e;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+
+    /* SECTIONS */
+    section { padding: 80px 0; }
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #0b1a2b;
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      text-align: center;
+      color: #4a5c6c;
+      max-width: 700px;
+      margin: 0 auto 60px;
+      font-size: 1.15rem;
+    }
+
+    /* PRODUCTS WITH PHOTOS */
+    .products { background: #f4f7fb; }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      transition: 0.25s;
+      border: 1px solid #e1ecf5;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      border-color: #f5b042;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+    .product-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .product-card-body {
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .product-card-body i {
+      font-size: 2rem;
+      color: #f5b042;
+      margin-bottom: 12px;
+    }
+    .product-card-body h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #0b1a2b;
+    }
+    .product-card-body p { color: #3a4c5e; font-size: 1rem; }
+
+    /* GALLERY */
+    .gallery { background: white; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 20px;
+      transition: 0.3s;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.04);
+      box-shadow: 0 16px 30px rgba(0,0,0,0.15);
+    }
+
+    /* ABOUT */
+    .about { background: #f4f7fb; }
+    .about-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+    }
+    .about-text { flex: 1 1 400px; }
+    .about-text h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #0b1a2b;
+      margin-bottom: 20px;
+    }
+    .about-text p {
+      color: #3a4c5e;
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+    }
+    .about-text ul { list-style: none; margin: 20px 0; }
+    .about-text ul li {
+      margin-bottom: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 1.05rem;
+    }
+    .about-text ul li i { color: #f5b042; }
+    .about-image {
+      flex: 1 1 300px;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      min-height: 340px;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #0b1a2b;
+      color: white;
+    }
+    .contact .section-title { color: white; }
+    .contact .section-sub { color: #b0c4d9; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .contact-card {
+      background: #1f3349;
+      padding: 40px 30px;
+      border-radius: 24px;
+      text-align: center;
+      border-bottom: 5px solid #f5b042;
+    }
+    .contact-card i {
+      font-size: 2.5rem;
+      color: #f5b042;
+      margin-bottom: 16px;
+    }
+    .contact-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+    .contact-card a {
+      color: #f5b042;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+    .contact-card a:hover { text-decoration: underline; }
+
+    /* FOOTER */
+    footer {
+      background: #09131e;
+      color: #b0c4d9;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+    footer a { color: #f5b042; text-decoration: none; }
+
+    /* MOBILE */
+    @media (max-width: 700px) {
+      .hero h1 { font-size: 2.3rem; }
+      .hero { padding: 70px 0; }
+      .section-title { font-size: 2rem; }
+      .nav { flex-direction: column; }
+      .nav-links { gap: 16px; }
+      .gallery-grid img { height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <div class="logo"><i class="fas fa-circle-notch"></i> Tyre Factory</div>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>Premium Tyres,<br><span>Built to Last</span></h1>
+      <p>Factory-direct tyres engineered for safety, performance, and durability. Trusted by drivers everywhere.</p>
+      <a href="#contact" class="btn"><i class="fas fa-phone"></i> Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat"><h2>25+</h2><p>Years Experience</p></div>
+        <div class="stat"><h2>12M</h2><p>Tyres Produced</p></div>
+        <div class="stat"><h2>40+</h2><p>Countries Served</p></div>
+        <div class="stat"><h2>98%</h2><p>Happy Customers</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS WITH PHOTOS -->
+  <section class="products" id="products">
+    <div class="container">
+      <h2 class="section-title">Our Tyre Range</h2>
+      <p class="section-sub">Every tyre is tested for safety, durability, and performance.</p>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=80" alt="Car Tyres">
+          <div class="product-card-body">
+            <i class="fas fa-car"></i>
+            <h3>Car Tyres</h3>
+            <p>Quiet, comfortable, and fuel-efficient for everyday driving.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" alt="Truck Tyres">
+          <div class="product-card-body">
+            <i class="fas fa-truck"></i>
+            <h3>Truck Tyres</h3>
+            <p>Reinforced for heavy loads and long-haul reliability.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80" alt="Motorcycle Tyres">
+          <div class="product-card-body">
+            <i class="fas fa-motorcycle"></i>
+            <h3>Motorcycle Tyres</h3>
+            <p>Precision handling and excellent grip for every ride.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80" alt="Industrial Tyres">
+          <div class="product-card-body">
+            <i class="fas fa-industry"></i>
+            <h3>Industrial Tyres</h3>
+            <p>Puncture-resistant and tough for machinery and loaders.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1592838064575-70ed626d3a0e?auto=format&fit=crop&w=800&q=80" alt="Agricultural Tyres">
+          <div class="product-card-body">
+            <i class="fas fa-tractor"></i>
+            <h3>Agricultural Tyres</h3>
+            <p>High-traction designs built for mud and rough terrain.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=800&q=80" alt="Winter Tyres">
+          <div class="product-card-body">
+            <i class="fas fa-snowflake"></i>
+            <h3>Winter Tyres</h3>
+            <p>Maximum control in snow, ice, and cold conditions.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Inside Our Factory</h2>
+      <p class="section-sub">A look at our tyres, production line, and quality testing.</p>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=800&q=80" alt="Tyre close-up">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Performance tyre">
+        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80" alt="Tyre on road">
+        <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=80" alt="Car wheel">
+        <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="Tyre tread">
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80" alt="Truck wheel">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-wrap">
+      <div class="about-text">
+        <h2>Built in our factory.<br>Trusted on every road.</h2>
+        <p>At Tyre Factory, we combine advanced manufacturing with real-world testing. Every tyre is built to perform.</p>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> ISO & DOT certified production</li>
+          <li><i class="fas fa-check-circle"></i> Advanced automated manufacturing</li>
+          <li><i class="fas fa-check-circle"></i> Rigorous quality control</li>
+          <li><i class="fas fa-check-circle"></i> Eco-friendly materials</li>
+        </ul>
+        <a href="#contact" class="btn"><i class="fas fa-envelope"></i> Contact Us</a>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=800&q=80" alt="Tyre manufacturing factory">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-sub">Reach out directly — we respond fast.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fas fa-phone-volume"></i>
+          <h3>Call Us</h3>
+          <a href="tel:9768294537">9768294537</a>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-envelope-open-text"></i>
+          <h3>Email Us</h3>
+          <a href="mailto:Abdul.SamadGmail.Com">Abdul.SamadGmail.Com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Tyre Factory – Abdul Samad. All rights reserved.</p>
+      <p><i class="fas fa-phone"></i> 9768294537 &nbsp;|&nbsp; <i class="fas fa-envelope"></i> <a href="mailto:Abdul.SamadGmail.Com">Abdul.SamadGmail.Com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
